@@ -1,0 +1,155 @@
+<!-- ══════════════════════ STAGE 5 ══════════════════════ -->
+<div id="stage-5" class="stage-section completed">
+  <div class="stage-header completed">
+    <span class="stage-badge completed">05 · Completed</span>
+    <span class="stage-name">Fitment Creation</span>
+    <span class="stage-desc">Multi-level approval workflow</span>
+    <a href="#top" class="back-to-top">↑ Top</a>
+  </div>
+  <div class="stage-body">
+    <div class="flow-grid cols-3">
+      <div class="approval-flow" style="border: 2px solid var(--orange); border-radius: 8px; padding: 12px;">
+        <div class="section-label" style="color: var(--orange); margin-bottom: 12px;">Pre-Approval Steps</div>
+        <div class="approval-step">
+          <div class="approval-icon" style="background: var(--orange-dim)">
+            ✓
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">Fitment Initiated</div>
+            <div class="approval-sub">Complete</div>
+          </div>
+        </div>
+        <div class="approval-step">
+          <div class="approval-icon" style="background: var(--orange-dim)">
+            ✓
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">Recruiter Fill Fitment Data</div>
+            <div class="approval-sub">Complete</div>
+          </div>
+        </div>
+        <div class="approval-step">
+          <div class="approval-icon" style="background: var(--orange-dim)">
+            ✓
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">Generate Offer Letter</div>
+            <div class="approval-sub">Complete</div>
+          </div>
+        </div>
+        <div class="approval-step">
+          <div class="approval-icon" style="background: var(--orange-dim)">
+            🚀
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">Fitment Initiated</div>
+            <div class="approval-sub">Send for L1 Approval</div>
+          </div>
+        </div>
+      </div>
+      <div class="approval-flow" style="border: 2px solid var(--orange); border-radius: 8px; padding: 12px;">
+        <div class="section-label" style="color: var(--orange); margin-bottom: 12px;">Approval Flow</div>
+        <div class="approval-step">
+          <div
+            class="approval-icon"
+            style="background: rgba(245, 158, 11, 0.1)"
+          >
+            ⏳
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">L1 Approval Pending</div>
+          </div>
+        </div>
+        <div class="approval-step">
+          <div
+            class="approval-icon"
+            style="background: rgba(16, 185, 129, 0.1)"
+          >
+            ✓/✗
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">L1 Approve / Reject</div>
+            <div class="approval-sub">
+              Reject → Modify Fitment (loops back)
+            </div>
+          </div>
+          <span class="approval-badge loop">LOOP on Reject</span>
+        </div>
+        <div class="approval-step">
+          <div class="approval-icon" style="background: var(--blue-dim)">
+            ?
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">L2 Approval Needed?</div>
+          </div>
+        </div>
+        <div class="approval-step">
+          <div
+            class="approval-icon"
+            style="background: rgba(245, 158, 11, 0.1)"
+          >
+            ⏳
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">L2 Approval Pending</div>
+            <div class="approval-sub">If YES required</div>
+          </div>
+        </div>
+        <div class="approval-step">
+          <div
+            class="approval-icon"
+            style="background: rgba(16, 185, 129, 0.1)"
+          >
+            ✓/✗
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">L2 Approve / Reject</div>
+            <div class="approval-sub">
+              Reject → Modify Fitment (loops back)
+            </div>
+          </div>
+          <span class="approval-badge loop">LOOP on Reject</span>
+        </div>
+        <div class="approval-step">
+          <div class="approval-icon" style="background: var(--green-dim)">
+            ✅
+          </div>
+          <div class="approval-text">
+            <div class="approval-label">Approved</div>
+            <div class="approval-sub">Proceed to OMT Review</div>
+          </div>
+          <span class="approval-badge fwd">FORWARD</span>
+        </div>
+      </div>
+      <div class="flow-card card-info" style="align-self: start">
+        <div class="flow-card-title info">Key Rules</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot blue">i</div>
+            <div class="step-content">
+              <div class="step-label">
+                Modify Fitment available at any rejection point
+              </div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot blue">i</div>
+            <div class="step-content">
+              <div class="step-label">
+                L2 approval is conditional — only triggered if configured
+              </div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot blue">i</div>
+            <div class="step-content">
+              <div class="step-label">
+                Both approvals must be cleared before OMT Review begins
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

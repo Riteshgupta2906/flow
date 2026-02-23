@@ -1,0 +1,96 @@
+<!-- ══════════════════════ STAGE 6 ══════════════════════ -->
+<div id="stage-6" class="stage-section completed">
+  <div class="stage-header completed">
+    <span class="stage-badge completed">06 · Completed</span>
+    <span class="stage-name">OMT Review</span>
+    <span class="stage-desc"
+      >Offer creation, candidate acceptance, PI form trigger</span
+    >
+    <a href="#top" class="back-to-top">↑ Top</a>
+  </div>
+  <div class="stage-body">
+    <div class="flow-grid cols-3">
+      <div class="flow-card card-admin">
+        <div class="flow-card-title admin">
+          Review Offer (OMT / Admin)
+        </div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot admin">1</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">OMT Login</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot admin">2</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">View / Edit Offer</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot admin">3</div>
+            <div class="step-content">
+              <div class="step-label">Send Offer to Candidate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flow-card card-candidate">
+        <div class="flow-card-title candidate">Candidate Action</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot candidate">1</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Candidate Login</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot candidate">2</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">
+                View Application + Offer Details
+              </div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot candidate">3</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Generate OTP for Verification</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot candidate">4</div>
+            <div class="step-content">
+              <div class="step-label">Accept / Reject Offer</div>
+              <div class="decision-branches" style="margin-top: 5px">
+                <div class="branch-yes" style="font-size: 9px">
+                  ACCEPT → Trigger PI Mail
+                </div>
+                <div class="branch-no" style="font-size: 9px">
+                  REJECT → Loop back to OMT
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flow-card card-admin">
+        <div class="flow-card-title green">Trigger PI Form Mail</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot green">→</div>
+            <div class="step-content">
+              <div class="step-label">Trigger Mail to Candidate</div>
+              <div class="step-sublabel">On offer acceptance</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

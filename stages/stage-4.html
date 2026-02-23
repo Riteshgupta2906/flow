@@ -1,0 +1,216 @@
+<!-- ══════════════════════ STAGE 4 ══════════════════════ -->
+<div id="stage-4" class="stage-section completed">
+  <div class="stage-header completed">
+    <span class="stage-badge completed">04 · Completed</span>
+    <span class="stage-name">Interview Round Schedule</span>
+    <span class="stage-desc">Human Interview / AI Interview</span>
+    <a href="#top" class="back-to-top">↑ Top</a>
+  </div>
+  <div class="stage-body">
+    <div class="section-label">Human Interview Flow</div>
+    <div class="flow-grid cols-3">
+      <!-- Admin: Find Interviewer Slots -->
+      <div class="flow-card card-admin">
+        <div class="flow-card-title admin">Admin — Find Slots</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot admin">1</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Setup Interview Details</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot admin">2</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Find Available Slots</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot green">3</div>
+            <div class="step-content">
+              <div class="step-label">Send for Approval</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interviewer Approval -->
+      <div class="flow-card card-admin">
+        <div class="flow-card-title admin">Interviewer — Approval</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot admin">1</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Receive Request</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot admin">2</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Select Slot</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot admin">3</div>
+            <div class="step-content">
+              <div class="step-label">Approve?</div>
+              <div class="decision-branches" style="margin-top: 5px">
+                <div class="branch-yes" style="font-size: 9px">YES</div>
+
+                <div class="branch-no" style="font-size: 9px">
+                  NO : Generte More Slots
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot green">→</div>
+            <div class="step-content">
+              <div class="step-label">Slot Approved</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot admin">4</div>
+            <div class="step-content">
+              <div class="step-label">Send to Candidate?</div>
+              <div class="decision-branches" style="margin-top: 5px">
+                <div class="branch-no" style="font-size: 9px">NO</div>
+                <div class="branch-yes" style="font-size: 9px">YES -></div>
+              </div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot green">→</div>
+            <div class="step-content">
+              <div class="step-label">Direct Schedule</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Candidate Slot Selection (When Interviewer Approves & Candidate Confirms) -->
+      <div class="flow-card card-candidate">
+        <div class="flow-card-title candidate">Candidate — Slot Selection</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot candidate">→</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Receive Slot Email</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot candidate">1</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Login</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot candidate">2</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Go to Application</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot candidate">3</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Select Slot</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot green">✓</div>
+            <div class="step-content">
+              <div class="step-label">Scheduled</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-label" style="margin-top: 24px">AI Interview Flow</div>
+    <div class="flow-grid cols-2">
+      <!-- Admin: Schedule AI Interview -->
+      <div class="flow-card card-admin">
+        <div class="flow-card-title admin">Admin — Prepare AI Interview</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot admin">1</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Move Candidate to AI Interview</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot admin">2</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Fetch Questionnaire + Resume</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot green">3</div>
+            <div class="step-content">
+              <div class="step-label">Schedule AI Interview</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Candidate AI Interview -->
+      <div class="flow-card card-candidate">
+        <div class="flow-card-title candidate">Candidate — AI Interview</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-dot candidate">1</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Receive Interview Email</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot candidate">2</div>
+            <div class="flow-step-connector"></div>
+            <div class="step-content">
+              <div class="step-label">Click Link & Join</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <div class="step-dot green">3</div>
+            <div class="step-content">
+              <div class="step-label">AI Conducts Interview</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AI Result -->
+    <div class="flow-card card-info" style="margin-top: 16px">
+      <div class="flow-card-title info">AI Interview Result</div>
+      <div class="flow-steps">
+        <div class="flow-step">
+          <div class="step-dot blue">→</div>
+          <div class="step-content">
+            <div class="step-label">AI Generates Detailed Result</div>
+            <div class="step-sublabel">
+              Score + Response Analysis + Feedback
+            </div>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="step-dot green">→</div>
+          <div class="step-content">
+            <div class="step-label">Result Sent to Admin</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
